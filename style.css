@@ -535,7 +535,7 @@ a {
     var(--surface-2);
 }
 
-/* Mockup de janela desktop (AutoForm Desktop) — app desktop fechado, sem capa real */
+/* Mockup de janela desktop (Autoform Desktop) — app desktop fechado, sem capa real */
 .mock-window {
   display: flex;
   flex-direction: column;
